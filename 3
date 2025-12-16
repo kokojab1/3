@@ -1,0 +1,59 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "l" << endl;
+    cout << "o" << endl;
+    cout << "h" << endl;
+    return 0;
+}
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string text;
+    cout << "required row: ";
+    getline(cin, text);
+    cout << "row: " << text.length() << endl;
+    return 0;
+}
+#include <iostream>
+using namespace std;
+
+int main() {
+    int width, height;
+    cout << "Insert Width ";
+    cin >> width;
+    cout << "Insert Height ";
+    cin >> height;
+
+    for (int h = 0; h < height; h++) {
+        for (int w = 0; w < width; w++) {
+            cout << "*";
+        }
+        cout << endl;
+    }
+    return 0;
+}
+#include <iostream>
+using namespace std;
+
+int main() {
+    int H;
+    cout << "Insert rhombus size (odd only): ";
+    cin >> H;
+
+    for (int i = 1; i <= H; i += 2) {
+        for (int j = 0; j < H - i; j++) cout << " ";
+        for (int j = 0; j < i; j++) cout << "*";
+        cout << endl;
+    }
+
+    for (int i = H - 2; i >= 1; i -= 2) {
+        for (int j = 0; j < H - i; j++) cout << " ";
+        for (int j = 0; j < i; j++) cout << "*";
+        cout << endl;
+    }
+    return 0;
+}
